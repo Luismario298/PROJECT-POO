@@ -63,7 +63,7 @@ public class VentanaPrincipal extends JFrame {
             }
         };
 
-        JButton btnAlta = new JButton("Alta");
+        JButton btnAlta = new JButton("Agregar");
         JButton btnMod = new JButton("Modificar");
         JButton btnElim = new JButton("Eliminar");
 
@@ -160,7 +160,7 @@ public class VentanaPrincipal extends JFrame {
             }
         };
 
-        JButton btnAlta = new JButton("Alta");
+        JButton btnAlta = new JButton("Agregar");
         JButton btnMod = new JButton("Modificar");
         JButton btnElim = new JButton("Eliminar");
 
@@ -245,11 +245,11 @@ public class VentanaPrincipal extends JFrame {
         form.add(new JLabel("ID Cobertura:")); form.add(txtIdCob);
         form.add(new JLabel("Inicio (AAAA-MM-DD):")); form.add(txtInicio);
         form.add(new JLabel("Vencimiento (AAAA-MM-DD):")); form.add(txtFin);
-        form.add(new JLabel("Prima:")); form.add(txtPrima);
+        form.add(new JLabel("Precio:")); form.add(txtPrima);
         form.add(new JLabel("Estado:")); form.add(txtEstado);
 
         DefaultTableModel modelo = new DefaultTableModel(
-            new String[]{"ID", "Póliza", "Cliente", "Vehículo", "Aseg.", "Cob.", "Inicio", "Vence", "Prima", "Estado"}, 0
+            new String[]{"ID", "Póliza", "Cliente", "Vehículo", "Aseg.", "Cob.", "Inicio", "Vence", "Precio", "Estado"}, 0
         );
         JTable tabla = new JTable(modelo);
 
